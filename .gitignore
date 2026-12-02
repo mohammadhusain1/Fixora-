@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.db
+*.sqlite3
+.pytest_cache/
+.coverage
+
+# Environment
+.env
+!.env.example
+
+# Frontend (Node / React)
+node_modules/
+dist/
+build/
+.next/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
